@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Más Fotografías</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom,#020617,#0f172a);
+    color:white;
+    text-align:center;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+a{
+    color:#38bdf8;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+a:hover{
+    color:#f472b6;
+}
+
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.galeria img{
+    width:280px;
+    height:300px;
+    object-fit:cover;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+    box-shadow:0 8px 25px rgba(255,255,255,0.3);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+@media screen and (max-width: 768px) {
+    .galeria img {
+        width: 45%;
+        height: 250px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+    }
+
+    .galeria {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .galeria img {
+        width: 100%;
+        max-width: 350px;
+        height: 250px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>MÁS FOTOGRAFÍAS DEL CLUB</h1>
+
+<a href="index.html#fotos">
+    Volver a la página principal
+</a>
+
+<br><br>
+
+<div class="galeria">
+
+    <img src="cielo1.jpg.jpeg">
+    <img src="camino.jpg.jpeg">
+    <img src="natural.jpg.jpeg">
+    <img src="juego.jpg.jpeg">
+
+    <img src="lunas.jpeg">
+    <img src="luna.jpg.jpeg">
+    <img src="https://th.bing.com/th/id/OIP.cp8AirygEbhdgqgR_pjwZgHaEh?w=245&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+
+</div>
+
+</body>
+</html>

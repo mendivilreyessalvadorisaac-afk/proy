@@ -1,920 +1,925 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> CLUB DE FOTOGRAFIA </title>
     <style>
-    body{
-    font-family:Arial, sans-serif;
-    line-height:1.6;
-    background:linear-gradient(
-        to bottom,
-        #d9d9d9,
-        #f5f5f5,
-        #d9d9d9
-    );
-    margin:0;
-    padding:20px;
-    overflow-x:hidden;
-}
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(to bottom,
+                    #d9d9d9,
+                    #f5f5f5,
+                    #d9d9d9);
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+        }
 
-*{
-    box-sizing:border-box;
-}
+        * {
+            box-sizing: border-box;
+        }
 
-html{
-    scroll-behavior:smooth;
-}
+        html {
+            scroll-behavior: smooth;
+        }
 
-img{
-    max-width:100%;
-}
+        img {
+            max-width: 100%;
+        }
 
-section{
-    margin:30px 0;
-    padding:40px;
-    background:white;
-    border-radius:20px;
-    box-shadow:0px 5px 15px rgba(0,0,0,.25);
-    border-left:8px solid #850e0e;
-}
+        section {
+            margin: 30px 0;
+            padding: 40px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, .25);
+            border-left: 8px solid #850e0e;
+        }
 
-h2{
-    color:#850e0e;
-    text-shadow:2px 2px 5px gray;
-    text-align:center;
-}
+        h2 {
+            color: #850e0e;
+            text-shadow: 2px 2px 5px gray;
+            text-align: center;
+        }
 
-nav{
-    background:#850e0e;
-    padding:15px;
-    display:flex;
-    justify-content:center;
-    gap:20px;
-    flex-wrap:wrap;
-}
+        nav {
+            background: #850e0e;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    font-weight:bold;
-    padding:10px 15px;
-    transition:.3s;
-}
-
-nav a:hover{
-    color:#ffffff;
-}
-
-
-.boton-seccion{
-    display:inline-block;
-    margin-top:15px;
-    background:#0a396e;
-    color:white;
-    text-decoration:none;
-    padding:10px 18px;
-    border-radius:10px;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            transition: .3s;
+        }
 
-.boton-seccion:hover{
-    background:black;
-}
+        nav a:hover {
+            color: #ffffff;
+        }
 
-.carrusel-fotos{
 
-    display:flex;
+        .boton-seccion {
+            display: inline-block;
+            margin-top: 15px;
+            background: #0a396e;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 10px;
+        }
 
-    justify-content:center;
+        .boton-seccion:hover {
+            background: black;
+        }
 
-    align-items:center;
+        .carrusel-fotos {
 
-    gap:20px;
+            display: flex;
 
-    margin:30px auto;
+            justify-content: center;
 
-    flex-wrap:wrap;
+            align-items: center;
 
-}
+            gap: 20px;
 
-.foto{
+            margin: 30px auto;
 
-    width:220px;
+            flex-wrap: wrap;
 
-    height:180px;
+        }
 
-    object-fit:cover;
+        .foto {
 
-    border:5px solid white;
+            width: 220px;
 
-    border-radius:10px;
+            height: 180px;
 
-    box-shadow:0px 5px 15px rgba(0,0,0,.3);
+            object-fit: cover;
 
-    transition:.3s;
+            border: 5px solid white;
 
-}
+            border-radius: 10px;
 
-.foto:hover{
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, .3);
 
-    transform:translateY(-10px) scale(1.05);
+            transition: .3s;
 
-}
+        }
 
-.contenedor{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:50px;
-}
+        .foto:hover {
 
-.texto-inicio{
-    flex:1;
-}
+            transform: translateY(-10px) scale(1.05);
 
-.video-inicio{
-    flex-shrink:0;
-}
+        }
 
-video{
-    width:500px;
-    max-width:100%;
-    border-radius:15px;
-    box-shadow:0px 5px 15px black;
-}
+        .contenedor {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
 
-/* SABER MAS */
+        .texto-inicio {
+            flex: 1;
+        }
 
-.contenedor-mas{
-    display:flex;
-    justify-content:space-between;
-    align-items:flex-start;
-    gap:40px;
+        .video-inicio {
+            flex-shrink: 0;
+        }
 
-    background:#f5f5f5;
-    padding:20px;
-    border-radius:15px;
-    box-shadow:0px 4px 10px gray;
-}
+        video {
+            width: 500px;
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0px 5px 15px black;
+        }
 
-.texto-mas{
-    flex:1;
-    font-size:20px;
-}
+        /* SABER MAS */
 
-.multimedia-mas{
-    width:320px;
-    text-align:center;
-    flex-shrink:0;
-}
+        .contenedor-mas {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 40px;
 
-.multimedia-mas audio{
-    width:100%;
-}
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px gray;
+        }
 
-/* CAMARA */
+        .texto-mas {
+            flex: 1;
+            font-size: 20px;
+        }
 
-.camara{
-    width:220px;
-    height:220px;
+        .multimedia-mas {
+            width: 320px;
+            text-align: center;
+            flex-shrink: 0;
+        }
 
-    object-fit:cover;
+        .multimedia-mas audio {
+            width: 100%;
+        }
 
-    border-radius:50%;
+        /* CAMARA */
 
-    border:6px solid white;
+        .camara {
+            width: 220px;
+            height: 220px;
 
-    box-shadow:
-    0 0 10px white,
-    0 0 20px #0e2d6e,
-    0 0 30px #2f5ab8;
+            object-fit: cover;
 
-    transition:.5s;
-}
+            border-radius: 50%;
 
-.latido{
-    animation:latido .6s;
-}
+            border: 6px solid white;
 
-@keyframes latido{
+            box-shadow:
+                0 0 10px white,
+                0 0 20px #0e2d6e,
+                0 0 30px #2f5ab8;
 
-    0%{
-        transform:scale(1);
-    }
+            transition: .5s;
+        }
 
-    50%{
-        transform:scale(1.2);
-    }
+        .latido {
+            animation: latido .6s;
+        }
 
-    100%{
-        transform:scale(1);
-    }
+        @keyframes latido {
 
-}
+            0% {
+                transform: scale(1);
+            }
 
-.boton-camera{
-    background:#0a396e;
-    color:white;
-    border:none;
-    padding:10px 18px;
-    border-radius:10px;
-    cursor:pointer;
-}
+            50% {
+                transform: scale(1.2);
+            }
 
-.boton-camera:hover{
-    background:black;
-}
+            100% {
+                transform: scale(1);
+            }
 
-.contenedor-fotos{
-    display:flex;
-    gap:30px;
-}
+        }
 
-.menu-vertical{
-    width:220px;
-    background:white;
-    padding:20px;
-    border-radius:15px;
-    box-shadow:0px 4px 15px rgba(0,0,0,.3);
-}
+        .boton-camera {
+            background: #0a396e;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
 
-.menu-vertical a{
-    display:block;
-    margin:12px 0;
-    text-decoration:none;
-    font-weight:bold;
-}
+        .boton-camera:hover {
+            background: black;
+        }
 
-.menu-vertical a:hover{
-    color:#850e0e;
-}
+        .contenedor-fotos {
+            display: flex;
+            gap: 30px;
+        }
 
-.contenido-fotos{
-    flex:1;
-}
+        .menu-vertical {
+            width: 220px;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, .3);
+        }
 
-.galeria{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:15px;
-}
+        .menu-vertical a {
+            display: block;
+            margin: 12px 0;
+            text-decoration: none;
+            font-weight: bold;
+        }
 
-.galeria img{
+        .menu-vertical a:hover {
+            color: #850e0e;
+        }
 
-    width:100%;
+        .contenido-fotos {
+            flex: 1;
+        }
 
-    height:220px;
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
 
-    object-fit:cover;
+        .galeria img {
 
-    border-radius:10px;
+            width: 100%;
 
-    border:4px solid white;
+            height: 220px;
 
-    box-shadow:0px 5px 15px black;
+            object-fit: cover;
 
-    transition:.3s;
-}
+            border-radius: 10px;
 
-.galeria img:hover{
-    transform:scale(1.05);
-}
+            border: 4px solid white;
 
+            box-shadow: 0px 5px 15px black;
 
-.contenedor-formulario{
-    display:flex;
-    justify-content:center;
-    gap:30px;
-    align-items:flex-start;
-}
+            transition: .3s;
+        }
 
-.marco-formulario{
-    width:650px;
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
 
-    border:3px solid #850e0e;
-    border-radius:15px;
-    padding:20px;
 
-    background:#f5f5f5;
+        .contenedor-formulario {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            align-items: flex-start;
+        }
 
-    box-shadow:0px 4px 10px gray;
-}
+        .marco-formulario {
+            width: 650px;
 
-.marco-formulario input{
-    width:90%;
-}
+            border: 3px solid #850e0e;
+            border-radius: 15px;
+            padding: 20px;
 
+            background: #f5f5f5;
 
+            box-shadow: 0px 4px 10px gray;
+        }
 
-.lado-resultados{
-    width:350px;
+        .marco-formulario input {
+            width: 90%;
+        }
 
-    display:flex;
-    flex-direction:column;
 
-    gap:20px;
-}
 
-.marco-datos{
-    border:3px solid #0f0569;
-    border-radius:15px;
-    padding:20px;
-    background:#f5f5f5;
-    box-shadow:0px 4px 10px gray;
-}
+        .lado-resultados {
+            width: 350px;
 
-.marco-datos p{
-    white-space:pre-line;
-}
+            display: flex;
+            flex-direction: column;
+
+            gap: 20px;
+        }
 
-.camara-formulario{
-    width:100%;
-    border-radius:15px;
-    box-shadow:0px 5px 15px black;
-}
+        .marco-datos {
+            border: 3px solid #0f0569;
+            border-radius: 15px;
+            padding: 20px;
+            background: #f5f5f5;
+            box-shadow: 0px 4px 10px gray;
+        }
 
-input{
-    width:100%;
-    padding:8px;
-    border-radius:8px;
-    border:1px solid gray;
-}
+        .marco-datos p {
+            white-space: pre-line;
+        }
 
-button{
-    background:#850e0e;
-    color:white;
-    border:none;
-    padding:10px 15px;
-    border-radius:10px;
-    cursor:pointer;
-}
+        .camara-formulario {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0px 5px 15px black;
+        }
 
-button:hover{
-    background:black;
-}
+        input {
+            width: 100%;
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid gray;
+        }
 
-/* CONTACTO */
+        button {
+            background: #850e0e;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
 
-.contenedor-contacto{
-    display:flex;
-    gap:30px;
-}
+        button:hover {
+            background: black;
+        }
 
-.menu-contacto{
-    width:220px;
-    background:white;
-    padding:20px;
-    border-radius:15px;
-    box-shadow:0px 4px 15px rgba(0,0,0,.3);
-}
+        /* CONTACTO */
 
-.menu-contacto a{
-    display:block;
-    text-decoration:none;
-    color:black;
-    font-weight:bold;
-    margin:8px 0;
-}
+        .contenedor-contacto {
+            display: flex;
+            gap: 30px;
+        }
 
-.menu-contacto a:hover{
-    color:blue;
-}
+        .menu-contacto {
+            width: 220px;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, .3);
+        }
 
-.submenu{
-    margin-left:20px;
-    margin-bottom:15px;
-}
+        .menu-contacto a {
+            display: block;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            margin: 8px 0;
+        }
 
-.submenu a{
-    color:blue;
-    font-size:14px;
-}
+        .menu-contacto a:hover {
+            color: blue;
+        }
 
-.contenido-contacto{
-    flex:1;
-}
+        .submenu {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
 
-.perfil-facebook{
-    display:flex;
-    align-items:center;
-    gap:20px;
-}
+        .submenu a {
+            color: blue;
+            font-size: 14px;
+        }
 
-.logo-facebook{
-    width:90px;
-    height:90px;
-    object-fit:cover;
-    border-radius:50%;
-}
+        .contenido-contacto {
+            flex: 1;
+        }
 
-.imagen-web{
-    width:350px;
-    border-radius:15px;
-}
+        .perfil-facebook {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
 
-.mapa-interactivo{
-    width:100%;
-    max-width:700px;
-    height:400px;
+        .logo-facebook {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
 
-    border:none;
+        .imagen-web {
+            width: 350px;
+            border-radius: 15px;
+        }
 
-    border-radius:15px;
+        .mapa-interactivo {
+            width: 100%;
+            max-width: 700px;
+            height: 400px;
 
-    box-shadow:0px 5px 15px rgba(0,0,0,.3);
-}
+            border: none;
 
-.icono-red{
+            border-radius: 15px;
 
-    width:90px;
-    height:90px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, .3);
+        }
 
-    object-fit:cover;
+        .icono-red {
 
-    border-radius:15px;
+            width: 90px;
+            height: 90px;
 
-    box-shadow:0px 4px 10px gray;
+            object-fit: cover;
 
-}
+            border-radius: 15px;
 
-.datos-contacto{
+            box-shadow: 0px 4px 10px gray;
 
-    display:flex;
+        }
 
-    justify-content:center;
+        .datos-contacto {
 
-    align-items:center;
+            display: flex;
 
-    gap:50px;
+            justify-content: center;
 
-    flex-wrap:wrap;
+            align-items: center;
 
-}
+            gap: 50px;
 
-.contacto-item{
+            flex-wrap: wrap;
 
-    display:flex;
+        }
 
-    align-items:center;
+        .contacto-item {
 
-    gap:15px;
+            display: flex;
 
-}
+            align-items: center;
 
-.icono-contacto{
-    width:70px;
-}
+            gap: 15px;
 
-.info-facebook{
-    max-width:400px;
-}
+        }
 
-.datos-contacto{
-    display:flex;
-    align-items:center;
-    gap:50px;
-    flex-wrap:wrap;
-}
+        .icono-contacto {
+            width: 70px;
+        }
 
-.contacto-item{
-    display:flex;
-    align-items:center;
-    gap:12px;
-}
+        .info-facebook {
+            max-width: 400px;
+        }
 
-.contacto-item p{
-    margin:0;
-}
+        .datos-contacto {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
 
-.icono-contacto{
-    width:50px;
-    height:50px;
-    object-fit:contain;
-}
+        .contacto-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
 
-.contenido-contacto{
-    flex:1;
-    text-align:center;
-}
+        .contacto-item p {
+            margin: 0;
+        }
 
-.perfil-facebook{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    gap:20px;
-}
+        .icono-contacto {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
 
-.info-facebook{
-    text-align:left;
-}
+        .contenido-contacto {
+            flex: 1;
+            text-align: center;
+        }
 
-#contactos{
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-}
+        .perfil-facebook {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
 
-.datos-contacto{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    gap:50px;
-    flex-wrap:wrap;
-}
+        .info-facebook {
+            text-align: left;
+        }
 
-#direccion{
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-}
+        #contactos {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
 
-.mapa-interactivo{
-    width:700px;
-    max-width:100%;
-    height:400px;
-    border:none;
-    border-radius:15px;
-    box-shadow:0px 5px 15px rgba(0,0,0,.3);
-}
-
-/* RESPONSIVE */
-
-@media(max-width:768px){
-
-    .contenedor,
-    .contenedor-mas,
-    .contenedor-fotos,
-    .contenedor-formulario,
-    .contenedor-contacto{
-        flex-direction:column;
-    }
-
-    .multimedia-mas,
-    .menu-vertical,
-    .menu-contacto,
-    .lado-resultados{
-        width:100%;
-    }
-
-    .galeria{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    video{
-        width:100%;
-    }
-}
-
-@media(max-width:480px){
-
-    .galeria{
-        grid-template-columns:1fr;
-    }
-
-    .texto-mas{
-        font-size:18px;
-    }
-
-}
-        
-html, body {
-    width: 100%;
-    max-width: 100%;
-}
-
-body {
-    padding: clamp(10px, 2.5vw, 20px);
-}
-
-h1 {
-    font-size: clamp(1.25rem, 3vw, 2rem);
-    overflow-wrap: anywhere;
-}
-
-section {
-    padding: clamp(16px, 4vw, 40px);
-    min-width: 0;
-}
-
-section > *,
-.contenedor > *,
-.contenedor-mas > *,
-.contenedor-fotos > *,
-.contenedor-formulario > *,
-.contenedor-contacto > * {
-    min-width: 0;
-}
-
-img, video, iframe {
-    max-width: 100%;
-}
-
-img {
-    height: auto;
-}
-
-video {
-    display: block;
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-}
-
-.contenedor {
-    flex-wrap: wrap;
-}
-
-.texto-inicio,
-.video-inicio,
-.texto-mas,
-.multimedia-mas,
-.contenido-fotos,
-.contenido-contacto {
-    min-width: 0;
-}
-
-.video-inicio {
-    flex: 1 1 320px;
-}
-
-.multimedia-mas {
-    flex: 0 1 320px;
-}
-
-.carrusel-fotos {
-    width: 100%;
-}
-
-.foto {
-    width: clamp(140px, 22vw, 220px);
-    max-width: 100%;
-    height: clamp(120px, 18vw, 180px);
-}
-
-.contenedor-mas {
-    flex-wrap: wrap;
-}
-
-.contenedor-fotos,
-.contenedor-contacto {
-    flex-wrap: wrap;
-}
-
-.menu-vertical,
-.menu-contacto {
-    flex: 0 1 220px;
-    max-width: 100%;
-}
-
-.galeria {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
-}
-
-.galeria img {
-    width: 100%;
-    height: clamp(150px, 22vw, 220px);
-}
-
-.contenedor-formulario {
-    flex-wrap: wrap;
-    width: 100%;
-}
-
-.marco-formulario {
-    width: 100%;
-    max-width: 650px;
-    min-width: 0;
-}
-
-.marco-formulario form,
-.marco-formulario input {
-    width: 100%;
-    max-width: 100%;
-}
-
-.lado-resultados {
-    width: 100%;
-    max-width: 350px;
-    min-width: 0;
-}
-
-.mapa-interactivo {
-    display: block;
-    width: 100%;
-    max-width: 700px;
-    height: clamp(250px, 50vw, 400px);
-}
-
-.imagen-web {
-    width: 100%;
-    max-width: 350px;
-    height: auto;
-}
-
-.datos-contacto {
-    width: 100%;
-    gap: clamp(15px, 4vw, 50px);
-}
-
-.contacto-item {
-    min-width: 0;
-    max-width: 100%;
-    overflow-wrap: anywhere;
-}
-
-.icono-red {
-    width: clamp(60px, 12vw, 90px);
-    height: clamp(60px, 12vw, 90px);
-}
-
-.icono-contacto {
-    flex-shrink: 0;
-}
-
-audio {
-    width: 100%;
-    max-width: 100%;
-}
-
-input, button {
-    max-width: 100%;
-}
-
-@media (max-width: 900px) {
-    .contenedor {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 25px;
-    }
-
-    .video-inicio {
-        width: 100%;
-    }
-
-    .video-inicio video {
-        margin: 0 auto;
-    }
-
-    .contenedor-mas {
-        align-items: stretch;
-    }
-
-    .multimedia-mas {
-        width: 100%;
-        max-width: 100%;
-    }
-
-    .contenedor-fotos,
-    .contenedor-contacto {
-        flex-direction: column;
-    }
-
-    .menu-vertical,
-    .menu-contacto {
-        width: 100%;
-        max-width: none;
-        flex-basis: auto;
-    }
-
-    .contenedor-formulario {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .marco-formulario,
-    .lado-resultados {
-        width: 100%;
-        max-width: 650px;
-    }
-}
-
-@media (max-width: 768px) {
-    nav {
-        gap: 6px;
-        padding: 10px;
-    }
-
-    nav a {
-        padding: 8px 10px;
-        text-align: center;
-        font-size: 0.9rem;
-    }
-
-    .galeria {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .perfil-facebook {
-        flex-wrap: wrap;
-    }
-
-    .datos-contacto {
-        gap: 20px;
-    }
-}
-
-@media (max-width: 480px) {
-    body {
-        padding: 8px;
-    }
-
-    section {
-        margin: 18px 0;
-        padding: 15px;
-        border-left-width: 5px;
-        border-radius: 14px;
-    }
-
-    nav {
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 5px;
-        padding: 8px;
-    }
-
-    nav a {
-    width: auto;
-    flex: 0 1 auto;
-    padding: 7px 8px;
-    font-size: 12px;
-    text-align: center;
-    }
-
-    .carrusel-fotos {
-        gap: 10px;
-    }
-
-    .foto {
-        width: calc(50% - 10px);
-        height: 125px;
-    }
-
-    .galeria {
-        grid-template-columns: 1fr;
-    }
-
-    .galeria img {
-        height: auto;
-        max-height: 260px;
-    }
-
-    .texto-mas {
-        font-size: 16px;
-    }
-
-    .contacto-item {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .perfil-facebook {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .info-facebook {
-        text-align: center;
-    }
-
-    .mapa-interactivo {
-        height: 260px;
-    }
-
-    .marco-formulario {
-        padding: 14px;
-    }
-
-    button {
-        margin: 4px 2px;
-    }
-}
-
-</style>
+        .datos-contacto {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        #direccion {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .mapa-interactivo {
+            width: 700px;
+            max-width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, .3);
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px) {
+
+            .contenedor,
+            .contenedor-mas,
+            .contenedor-fotos,
+            .contenedor-formulario,
+            .contenedor-contacto {
+                flex-direction: column;
+            }
+
+            .multimedia-mas,
+            .menu-vertical,
+            .menu-contacto,
+            .lado-resultados {
+                width: 100%;
+            }
+
+            .galeria {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            video {
+                width: 100%;
+            }
+        }
+
+        @media(max-width:480px) {
+
+            .galeria {
+                grid-template-columns: 1fr;
+            }
+
+            .texto-mas {
+                font-size: 18px;
+            }
+
+        }
+
+        html,
+        body {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        body {
+            padding: clamp(10px, 2.5vw, 20px);
+        }
+
+        h1 {
+            font-size: clamp(1.25rem, 3vw, 2rem);
+            overflow-wrap: anywhere;
+        }
+
+        section {
+            padding: clamp(16px, 4vw, 40px);
+            min-width: 0;
+        }
+
+        section>*,
+        .contenedor>*,
+        .contenedor-mas>*,
+        .contenedor-fotos>*,
+        .contenedor-formulario>*,
+        .contenedor-contacto>* {
+            min-width: 0;
+        }
+
+        img,
+        video,
+        iframe {
+            max-width: 100%;
+        }
+
+        img {
+            height: auto;
+        }
+
+        video {
+            display: block;
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+        }
+
+        .contenedor {
+            flex-wrap: wrap;
+        }
+
+        .texto-inicio,
+        .video-inicio,
+        .texto-mas,
+        .multimedia-mas,
+        .contenido-fotos,
+        .contenido-contacto {
+            min-width: 0;
+        }
+
+        .video-inicio {
+            flex: 1 1 320px;
+        }
+
+        .multimedia-mas {
+            flex: 0 1 320px;
+        }
+
+        .carrusel-fotos {
+            width: 100%;
+        }
+
+        .foto {
+            width: clamp(140px, 22vw, 220px);
+            max-width: 100%;
+            height: clamp(120px, 18vw, 180px);
+        }
+
+        .contenedor-mas {
+            flex-wrap: wrap;
+        }
+
+        .contenedor-fotos,
+        .contenedor-contacto {
+            flex-wrap: wrap;
+        }
+
+        .menu-vertical,
+        .menu-contacto {
+            flex: 0 1 220px;
+            max-width: 100%;
+        }
+
+        .galeria {
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+        }
+
+        .galeria img {
+            width: 100%;
+            height: clamp(150px, 22vw, 220px);
+        }
+
+        .contenedor-formulario {
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .marco-formulario {
+            width: 100%;
+            max-width: 650px;
+            min-width: 0;
+        }
+
+        .marco-formulario form,
+        .marco-formulario input {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .lado-resultados {
+            width: 100%;
+            max-width: 350px;
+            min-width: 0;
+        }
+
+        .mapa-interactivo {
+            display: block;
+            width: 100%;
+            max-width: 700px;
+            height: clamp(250px, 50vw, 400px);
+        }
+
+        .imagen-web {
+            width: 100%;
+            max-width: 350px;
+            height: auto;
+        }
+
+        .datos-contacto {
+            width: 100%;
+            gap: clamp(15px, 4vw, 50px);
+        }
+
+        .contacto-item {
+            min-width: 0;
+            max-width: 100%;
+            overflow-wrap: anywhere;
+        }
+
+        .icono-red {
+            width: clamp(60px, 12vw, 90px);
+            height: clamp(60px, 12vw, 90px);
+        }
+
+        .icono-contacto {
+            flex-shrink: 0;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        input,
+        button {
+            max-width: 100%;
+        }
+
+        @media (max-width: 900px) {
+            .contenedor {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 25px;
+            }
+
+            .video-inicio {
+                width: 100%;
+            }
+
+            .video-inicio video {
+                margin: 0 auto;
+            }
+
+            .contenedor-mas {
+                align-items: stretch;
+            }
+
+            .multimedia-mas {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .contenedor-fotos,
+            .contenedor-contacto {
+                flex-direction: column;
+            }
+
+            .menu-vertical,
+            .menu-contacto {
+                width: 100%;
+                max-width: none;
+                flex-basis: auto;
+            }
+
+            .contenedor-formulario {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .marco-formulario,
+            .lado-resultados {
+                width: 100%;
+                max-width: 650px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                gap: 6px;
+                padding: 10px;
+            }
+
+            nav a {
+                padding: 8px 10px;
+                text-align: center;
+                font-size: 0.9rem;
+            }
+
+            .galeria {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .perfil-facebook {
+                flex-wrap: wrap;
+            }
+
+            .datos-contacto {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 8px;
+            }
+
+            section {
+                margin: 18px 0;
+                padding: 15px;
+                border-left-width: 5px;
+                border-radius: 14px;
+            }
+
+            nav {
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 5px;
+                padding: 8px;
+            }
+
+            nav a {
+                width: auto;
+                flex: 0 1 auto;
+                padding: 7px 8px;
+                font-size: 12px;
+                text-align: center;
+            }
+
+            .carrusel-fotos {
+                gap: 10px;
+            }
+
+            .foto {
+                width: calc(50% - 10px);
+                height: 125px;
+            }
+
+            .galeria {
+                grid-template-columns: 1fr;
+            }
+
+            .galeria img {
+                height: auto;
+                max-height: 260px;
+            }
+
+            .texto-mas {
+                font-size: 16px;
+            }
+
+            .contacto-item {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .perfil-facebook {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .info-facebook {
+                text-align: center;
+            }
+
+            .mapa-interactivo {
+                height: 260px;
+            }
+
+            .marco-formulario {
+                padding: 14px;
+            }
+
+            button {
+                margin: 4px 2px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1 id="inicio"><marquee direction="right"> Centro De Estudios Tecnologicos Industriales y de Servicios No. 128 </marquee></h1>
+    <h1 id="inicio">
+        <marquee direction="right"> Centro De Estudios Tecnologicos Industriales y de Servicios No. 128 </marquee>
+    </h1>
     <nav>
-        <a href="#inicio"> | INICIO |    </a>
-        <a href="#mas"> | SABER MAS |    </a>
-        <a href="#fotos"> | ULTIMOS TRABAJOS |   </a>
-        <a href="#inscribirse"> | INSCRIBIRSE |      </a>
-        <a href="#contacto"> | CONTACTO |     </a>
+        <a href="#inicio"> | INICIO | </a>
+        <a href="#mas"> | SABER MAS | </a>
+        <a href="#fotos"> | ULTIMOS TRABAJOS | </a>
+        <a href="#inscribirse"> | INSCRIBIRSE | </a>
+        <a href="#contacto"> | CONTACTO | </a>
     </nav>
 
     <div class="carrusel-fotos">
 
-    <img src="carr.png" class="foto">
-    <img src="carrusel2.png" class="foto">
-    <img src="carrusel6.jpeg" class="foto">
-    <img src="carrusel4.png" class="foto">
-    <img src="carrusel5.png" class="foto">
-    
+        <img src="carr.png" class="foto">
+        <img src="carrusel2.png" class="foto">
+        <img src="carrusel6.jpeg" class="foto">
+        <img src="carrusel4.png" class="foto">
+        <img src="carrusel5.png" class="foto">
 
-</div>
+
+    </div>
 
     <section id="inicio">
         <h2 style="opacity:0.5;" align="center"> CLUB DE FOTOGRAFÍA </h2>
@@ -935,7 +940,7 @@ input, button {
                     Nuestro objetivo es desarrollar la creatividad de los alumnos,
                     capturando momentos únicos dentro y fuera de la escuela.
                 </p>
-                <a href="#mas" class="boton-seccion"> SABER MÁS   </a>
+                <a href="#mas" class="boton-seccion"> SABER MÁS </a>
             </div>
 
             <div class="video-inicio">
@@ -968,29 +973,34 @@ input, button {
             </div>
             <div class="multimedia-mas">
                 <h3> TIPS DE FOTOGRAFIA </h3>
-                <audio controls><source src="tips.mp3.mpeg" type="audio/mpeg">Tu navegador no soporta audio.</audio>
-                <audio id="sonidoCamara"><source src="camera.mp3.mpeg" type="audio/mpeg"></audio>
+                <audio controls>
+                    <source src="tips.mp3.mpeg" type="audio/mpeg">Tu navegador no soporta audio.
+                </audio>
+                <audio id="sonidoCamara">
+                    <source src="camera.mp3.mpeg" type="audio/mpeg">
+                </audio>
                 <br><br>
                 <h3>📸 Cámara Fotográfica</h3>
                 <img id="camara" src="camara-blanco.jpeg" class="camara" alt="Cámara Fotográfica">
                 <br><br>
-                <button type="button" class="boton-camera" onclick="tomarFoto()" title="Haz clic para tomar una fotografía"> Screenshot </button>
+                <button type="button" class="boton-camera" onclick="tomarFoto()"
+                    title="Haz clic para tomar una fotografía"> Screenshot </button>
                 <script>
                     let color = false;
-                    function tomarFoto(){
+                    function tomarFoto() {
                         let camara = document.getElementById("camara");
                         let sonido = document.getElementById("sonidoCamara");
                         sonido.currentTime = 0; sonido.play();
-                        if(color){ 
-                                    camara.src = "camara-blanco.jpeg";
-                                }else{
-                                        camara.src = "camara-color.jpeg";
+                        if (color) {
+                            camara.src = "camara-blanco.jpeg";
+                        } else {
+                            camara.src = "camara-color.jpeg";
 
-                                    }
-                                    color = !color;
-                                    camara.classList.remove("latido");
-                                    void camara.offsetWidth;
-                                    camara.classList.add("latido");
+                        }
+                        color = !color;
+                        camara.classList.remove("latido");
+                        void camara.offsetWidth;
+                        camara.classList.add("latido");
                     }
                 </script>
             </div>
@@ -1010,8 +1020,8 @@ input, button {
                 <h2 style="opacity:0.5;" align="center"> ÚLTIMOS TRABAJOS </h2>
                 <h3 align="center"> Algunas fotografías realizadas por integrantes del club. </h3>
                 <div class="galeria">
-                    <img src="https://scontent.fnog1-1.fna.fbcdn.net/v/t39.30808-6/825286277_1594778669110250_1599168177174019614_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x921&ctp=s2048x921&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cDR-vJF7HloQ7kNvwGgWk-v&_nc_oc=AdqIAFHjt_lOkrmJBx7ske3p4P-0U6cTu4P1nZ0WMaVmpFZa2AOliRdJvOc_3iKiq4c&_nc_zt=23&_nc_ht=scontent.fnog1-1.fna&_nc_gid=vkqxVIaAVDZqB1JO3Zl-QA&_nc_ss=7b389&oh=00_AQUlWtaqG3ykDmC3SE7MulBzrIQ5Ae12eRjrb50WULwiyA&oe=6B18C737" alt="Fotografía 1">
-                    <img src="https://th.bing.com/th/id/OIP.gSCJsiFUvw_fWNvMuD-fKwHaFj?w=212&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Fotografía 2">
+                    <img src="foto1.jpg" alt="Fotografía 1">
+                    <img src="foto2.jpg" alt="Fotografía 2">
                     <img src="foto3.jpg" alt="Fotografía 3">
                     <img src="foto4.jpg" alt="Fotografía 4">
                     <img src="foto5.jpg" alt="Fotografía 5">
@@ -1056,7 +1066,7 @@ input, button {
                     <label>Turno:</label><br>
                     <input type="text" id="turno"><br><br>
 
-                    <button type="submit"> Enviar  </button>
+                    <button type="submit"> Enviar </button>
                     <button type="reset"> Limpiar </button>
                 </form>
             </div>
@@ -1074,7 +1084,7 @@ input, button {
         <br>
         <a href="#contacto" class="boton-seccion"> CONTACTAR </a>
         <script>
-            document.getElementById("formulario").onsubmit = function(event){
+            document.getElementById("formulario").onsubmit = function (event) {
                 event.preventDefault();
                 let nombre = document.getElementById("nombre").value;
                 let primerapellido = document.getElementById("primerapellido").value;
@@ -1084,141 +1094,131 @@ input, button {
                 let especialidad = document.getElementById("especialidad").value;
                 let turno = document.getElementById("turno").value;
                 document.getElementById("resultado").innerText =
-                "Nombre Completo: " + nombre + " " + primerapellido + " " + segundoapellido + "\n\n" +
-                "Teléfono: " + telefono + "\n\n" +
-                "Semestre: " + semestre + "\n\n" +
-                "Especialidad: " + especialidad + "\n\n" +
-                "Turno: " + turno;
+                    "Nombre Completo: " + nombre + " " + primerapellido + " " + segundoapellido + "\n\n" +
+                    "Teléfono: " + telefono + "\n\n" +
+                    "Semestre: " + semestre + "\n\n" +
+                    "Especialidad: " + especialidad + "\n\n" +
+                    "Turno: " + turno;
             };
         </script>
     </section>
 
-   <section id="contacto">
+    <section id="contacto">
         <h2 style="opacity:0.5;" align="center"> CONTACTO </h2>
         <div class="contenedor-contacto">
             <div class="menu-contacto">
                 <h3>MENÚ</h3>
                 <a href="#redes">Redes Sociales</a>
                 <div class="submenu">
-                <a href="https://www.facebook.com/CETisNo.128OFICIAL/?locale=es_LA" target="_blank"> Facebook </a>
-                <a href="https://cetis128.edu.mx/" target="_blank"> Sitio Web </a>
-            </div>
-                
-            <a href="#contac">Contactos</a>
-            <div class="submenu">
-                <a href="#tel">Teléfono</a>
-                <a href="#correo">Correo</a>
-            </div>
-                
-            <a href="#direccion">Dirección</a>
-            <div class="submenu">
-                <a href="https://www.google.com/maps" target="_blank"> Ubicación </a>
-            </div>
-        </div>
+                    <a href="https://www.facebook.com/CETisNo.128OFICIAL/?locale=es_LA" target="_blank"> Facebook </a>
+                    <a href="https://cetis128.edu.mx/" target="_blank"> Sitio Web </a>
+                </div>
 
-        <div class="contenido-contacto">
-            <div id="redes">
+                <a href="#contac">Contactos</a>
+                <div class="submenu">
+                    <a href="#tel">Teléfono</a>
+                    <a href="#correo">Correo</a>
+                </div>
 
-    <h2>REDES SOCIALES</h2>
-
-    <div class="datos-contacto">
-
-        <div class="contacto-item">
-
-            <a href="https://www.facebook.com/CETisNo.128OFICIAL/?locale=es_LA"
-               target="_blank">
-
-                <img src="facebook.jpeg"
-                     class="icono-red"
-                     alt="Facebook">
-
-            </a>
-
-            <div>
-
-                <strong>Facebook Oficial</strong><br>
-
-                Centro de Estudios<br>
-                Tecnológicos Industrial<br>
-                y de Servicios No. 128
-
+                <a href="#direccion">Dirección</a>
+                <div class="submenu">
+                    <a href="https://www.google.com/maps" target="_blank"> Ubicación </a>
+                </div>
             </div>
 
-        </div>
+            <div class="contenido-contacto">
+                <div id="redes">
 
-        <div class="contacto-item">
+                    <h2>REDES SOCIALES</h2>
 
-            <a href="https://cetis128.edu.mx/"
-               target="_blank">
+                    <div class="datos-contacto">
 
-                <img src="sitioweb.jpeg"
-                     class="icono-red"
-                     alt="Sitio Web">
+                        <div class="contacto-item">
 
-            </a>
+                            <a href="https://www.facebook.com/CETisNo.128OFICIAL/?locale=es_LA" target="_blank">
 
-            <div>
+                                <img src="facebook.jpeg" class="icono-red" alt="Facebook">
 
-                <strong>Sitio Web Oficial</strong><br>
+                            </a>
 
-                CETis 128
+                            <div>
 
+                                <strong>Facebook Oficial</strong><br>
+
+                                Centro de Estudios<br>
+                                Tecnológicos Industrial<br>
+                                y de Servicios No. 128
+
+                            </div>
+
+                        </div>
+
+                        <div class="contacto-item">
+
+                            <a href="https://cetis128.edu.mx/" target="_blank">
+
+                                <img src="sitioweb.jpeg" class="icono-red" alt="Sitio Web">
+
+                            </a>
+
+                            <div>
+
+                                <strong>Sitio Web Oficial</strong><br>
+
+                                CETis 128
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <br><br>
+                <div id="contac">
+                    <h2>CONTACTOS</h2>
+                    <div class="datos-contacto">
+                        <div class="contacto-item">
+                            <div id="tel">
+
+                                <img src="telefono.png" class="icono-contacto" alt="Teléfono">
+
+                                <p>
+                                    Teléfono: 631 194 6265
+                                </p>
+                            </div>
+                        </div>
+                        <div class="contacto-item">
+                            <div id="correo">
+                                <img src="correo.jpeg" class="icono-contacto" alt="Correo">
+
+                                <p>
+                                    Correo: cetis128.dir@dgeti.sems.gob.mx
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <br><br>
+
+                    <div id="direccion">
+                        <h2>DIRECCIÓN</h2>
+                        <p>
+                            Dr. Jesús Martínez Ochoa #5,
+                            Col. Del Rosario,
+                            H. Nogales, Sonora,
+                            México C.P. 84020
+                        </p>
+                        <iframe class="mapa-interactivo"
+                            src="https://maps.google.com/maps?q=CETis%20128%20Nogales%20Sonora&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            allowfullscreen loading="lazy">
+                        </iframe>
+                        <p> Puedes mover el mapa, acercarte o alejarte directamente desde la página. </p>
+                    </div>
+                    <br>
+                    <a href="#inicio" class="boton-seccion"> VOLVER AL INICIO </a>
+                </div>
             </div>
-
-        </div>
-
-    </div>
-
-</div>
-            <br><br>
-            <div id="contac">
-            <h2>CONTACTOS</h2>
-            <div class="datos-contacto">
-    <div class="contacto-item">
-    <div id="tel">
-    
-        <img src="telefono.png"
-             class="icono-contacto"
-             alt="Teléfono">
-
-        <p>
-            Teléfono: 631 194 6265
-        </p>
-    </div>
-    </div>
-    <div class="contacto-item">
-        <div id="correo">
-        <img src="correo.jpeg"
-             class="icono-contacto"
-             alt="Correo">
-
-        <p>
-            Correo: cetis128.dir@dgeti.sems.gob.mx
-        </p>
-        </div>
-    </div>
-</div>
-            <br><br>
-            
-            <div class="direccion">
-                <h2>DIRECCIÓN</h2>
-                <p>
-                    Dr. Jesús Martínez Ochoa #5,
-                    Col. Del Rosario,
-                    H. Nogales, Sonora,
-                    México C.P. 84020
-                </p>
-                <iframe 
-                    class="mapa-interactivo" 
-                    src="https://maps.google.com/maps?q=CETis%20128%20Nogales%20Sonora&t=&z=15&ie=UTF8&iwloc=&output=embed" 
-                    allowfullscreen loading="lazy">
-                </iframe>
-                <p> Puedes mover el mapa, acercarte o alejarte directamente desde la página. </p>
-            </div>
-            <br>
-            <a href="#inicio" class="boton-seccion"> VOLVER AL INICIO </a>
-        </div>
-        </div>
     </section>
 </body>
+
 </html>

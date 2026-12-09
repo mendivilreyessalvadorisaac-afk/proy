@@ -31,8 +31,6 @@ img{
     max-width:100%;
 }
 
-/* SECCIONES */
-
 section{
     margin:30px 0;
     padding:40px;
@@ -48,7 +46,6 @@ h2{
     text-align:center;
 }
 
-/* MENU */
 nav{
     background:#850e0e;
     padding:15px;
@@ -70,7 +67,6 @@ nav a:hover{
     color:#ffffff;
 }
 
-/* BOTONES GENERALES */
 
 .boton-seccion{
     display:inline-block;
@@ -125,8 +121,6 @@ nav a:hover{
     transform:translateY(-10px) scale(1.05);
 
 }
-
-/* INICIO */
 
 .contenedor{
     display:flex;
@@ -232,8 +226,6 @@ video{
     background:black;
 }
 
-/* GALERIA */
-
 .contenedor-fotos{
     display:flex;
     gap:30px;
@@ -289,7 +281,6 @@ video{
     transform:scale(1.05);
 }
 
-/* FORMULARIO */
 
 .contenedor-formulario{
     display:flex;
@@ -587,9 +578,6 @@ button:hover{
 
 }
         
-/* ===== MEJORAS RESPONSIVAS ===== */
-
-/* Evita que los elementos excedan el ancho disponible */
 html, body {
     width: 100%;
     max-width: 100%;
@@ -849,7 +837,11 @@ input, button {
     }
 
     nav a {
-        width: 100%;
+    width: auto;
+    flex: 0 1 auto;
+    padding: 7px 8px;
+    font-size: 12px;
+    text-align: center;
     }
 
     .carrusel-fotos {
@@ -1179,9 +1171,9 @@ input, button {
 
 </div>
             <br><br>
-            <div class="datos-contacto" id="contac">
+            <div id="contac">
             <h2>CONTACTOS</h2>
-
+            <div class="datos-contacto">
     <div class="contacto-item" id="tel">
     
         <img src="telefono.png"
